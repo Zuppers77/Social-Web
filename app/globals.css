@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "./styles/design-system.css";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+}
+
+:root {
+  --background: var(--color-black);
+  --foreground: var(--color-neutral-25);
+  --card: var(--color-neutral-950);
+  --card-foreground: var(--color-neutral-25);
+  --popover: var(--color-neutral-950);
+  --popover-foreground: var(--color-neutral-25);
+  --primary: var(--color-primary-300);
+  --primary-foreground: var(--color-white);
+  --secondary: var(--color-neutral-800);
+  --secondary-foreground: var(--color-neutral-25);
+  --muted: var(--color-neutral-800);
+  --muted-foreground: var(--color-neutral-400);
+  --accent: var(--color-neutral-800);
+  --accent-foreground: var(--color-neutral-25);
+  --destructive: var(--color-accent-red);
+  --destructive-foreground: var(--color-neutral-25);
+  --border: var(--color-neutral-900);
+  --input: var(--color-neutral-900);
+  --ring: var(--color-primary-300);
+  --radius: var(--radius-lg);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button {
+    cursor: pointer;
+  }
+}
